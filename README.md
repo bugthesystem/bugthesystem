@@ -10,5 +10,3 @@ I'm an expert (🦖) programmer, who specialized in algorithms, system programmi
 - Have a strong focus on performance, it's a feature
 
 prev. [@Zalando](https://github.com/zalando), [@Microsoft](https://github.com/microsoft), [@HERE](https://github.com/heremaps) there..
-
-`old stuff:` [@ziyasal-archive](https://github.com/ziyasal-archive) etc
